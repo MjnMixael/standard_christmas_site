@@ -177,6 +177,10 @@
   }
   .btn:hover, .btn:focus-visible { background: var(--red-hover); transform: translateY(-2px); }
   .btn:focus-visible { outline: 3px solid var(--cream); outline-offset: 3px; }
+  .hero-cta { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; align-items: center; }
+  .btn-stream { background: var(--cream); color: var(--green-deep); }
+  .btn-stream:hover, .btn-stream:focus-visible { background: #fff; color: var(--green-deep); }
+  .btn-stream:focus-visible { outline: 3px solid var(--cream); outline-offset: 3px; }
   .official { font-size: .9rem; color: var(--cream-dim); margin: 14px 0 0; }
   .official a { color: var(--cream-dim); }
 
@@ -208,9 +212,6 @@
 
   .sponsor { text-align: center; }
   .sponsor .lead { margin-bottom: 24px; }
-  .livestream { background: var(--green); border: 1px solid var(--green-line); border-radius: 14px; padding: 26px 24px; max-width: 680px; margin: 0 auto; text-align: center; }
-  .livestream h2 { margin: 10px 0 0; }
-  .livestream .lead { margin-bottom: 20px; }
   .promo video { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--green-line); background: #000; box-shadow: 0 8px 30px rgba(0,0,0,.35); }
 
   .venue { text-align: center; }
@@ -282,8 +283,9 @@
       <span class="dot">&bull;</span>
       <span class="f">The Folly Theater</span>
     </div>
-    <div>
+    <div class="hero-cta">
       <a class="btn" href="https://follytheater.org/event/holiday-harmonies-2026/">Buy Tickets</a>
+      <a class="btn btn-stream" href="https://centralstandard.anywhereseat.com/access.php?event_id=16419&amp;time_id=15323">Watch the 2:30 livestream</a>
     </div>
     <p class="official">Official tickets are sold only through the Folly Theater.</p>
   </div>
@@ -310,15 +312,6 @@
       <p class="lead" style="margin-top:24px;">
         <a class="pill" href="events.ics">&#128197; Add to calendar</a>
       </p>
-    </section>
-
-    <section>
-      <div class="livestream">
-        <span class="tag">Matinee only</span>
-        <h2>Can&#8217;t be there? Watch live</h2>
-        <p class="lead">The 2:30 PM matinee will be streamed live online, so you can enjoy the show from anywhere. The 7:00 PM evening performance is in person only.</p>
-        <a class="pill" href="https://centralstandard.anywhereseat.com/access.php?event_id=16419&amp;time_id=15323">Watch the livestream</a>
-      </div>
     </section>
 
     <section class="promo">
