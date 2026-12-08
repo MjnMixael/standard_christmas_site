@@ -56,24 +56,7 @@
   }
   a { color: var(--cream); }
 
-  .display { font-family: "Cormorant SC", Georgia, serif; font-weight: 700; line-height: 1.12; letter-spacing: .01em; }
-  .eyebrow {
-    font-family: "Cormorant SC", Georgia, serif;
-    font-weight: 600; letter-spacing: .22em; text-transform: uppercase;
-    color: var(--cream-dim); font-size: clamp(.85rem, 2.6vw, 1.05rem); margin: 0;
-  }
-
-  .phead {
-    background-color: var(--hero-bg);
-    background-image: var(--tex);
-    background-repeat: repeat;
-    text-align: center;
-    padding: 30px 16px 32px;
-    border-bottom: 1px solid var(--green-line);
-  }
-  .phead h1 { margin: 6px 0 2px; font-size: clamp(2rem, 7vw, 3.1rem); }
-  .phead .sub { color: var(--cream-dim); margin: 0 0 22px; font-size: clamp(.95rem, 2.8vw, 1.1rem); }
-  .back { display: inline-block; margin-top: 18px; color: var(--cream-dim); text-decoration: none; font-size: .95rem; }
+  .back { color: var(--cream-dim); text-decoration: none; font-size: .95rem; }
   .back:hover { color: var(--cream); }
 
   .btn {
@@ -110,15 +93,6 @@
 </head>
 <body>
 
-<header class="phead">
-  <p class="eyebrow">Holiday Harmonies 2026</p>
-  <h1 class="display">Show Program</h1>
-  <p class="sub">Saturday, December 12, 2026 &bull; The Folly Theater</p>
-  <a class="btn" href="program.pdf" target="_blank" rel="noopener">View &amp; print the program (PDF)</a>
-  <br>
-  <a class="back" href="/">&larr; Back to the main page</a>
-</header>
-
 <main class="pages">
   <img src="pages/01.jpg" width="1294" height="2000" alt="Program cover — Holiday Harmonies 2026">
   <img src="pages/02.jpg" width="1294" height="2000" alt="Program page 2" loading="lazy">
@@ -136,6 +110,7 @@
 
 <div class="foot-cta">
   <a class="btn" href="program.pdf" target="_blank" rel="noopener">View &amp; print the program (PDF)</a>
+  <p style="margin:18px 0 0;"><a class="back" href="/">&larr; Back to the main page</a></p>
 </div>
 
 <footer>
